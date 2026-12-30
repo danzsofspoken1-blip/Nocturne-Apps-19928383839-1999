@@ -1,0 +1,4 @@
+{
+  "baseUrl": "https://your-panel-domain.com",
+  "wsUrl": "wss://your-panel-domain.com"
+}
